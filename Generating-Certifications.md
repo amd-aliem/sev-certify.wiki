@@ -63,10 +63,13 @@ Set the HTTP boot path using the URL & port of your dispatch server. By default 
 ```
 http://<server.ip.address>:8080/dispatch
 ```
-NOTE: Some server boot menus check that the path contains the .efi or .iso extension. In the future dispatch will support adding the extension, but for now:
-```
-http://<server.ip.address>:8080/dispatch?foo.efi
-```
+> [!NOTE]
+> Some server boot menus check that the path contains the .efi or .iso extension. Add a query parameter as a workaround:
+> ```
+> http://<server.ip.address>:8080/dispatch?foo.efi
+> ```
+> In the future dispatch will support adding the extension.
+
 Update the boot order so that HTTP boot is first.
 
 ### 3. Boot the machine using HTTP boot
