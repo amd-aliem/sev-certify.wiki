@@ -84,4 +84,8 @@ In either case, after this is complete you should see releases `development-host
 If they are not already enabled, check the box to enable issues, so that `dispatch` can send certification results in the form of a new issue.
 <img width="803" height="400" alt="image" src="https://github.com/user-attachments/assets/70597867-5261-453a-bfa9-0043ade6247d" />
 
-
+### 4. Run dispatch
+You can now run dispatch while specifying the new repository:
+```
+./target/release/dispatch --owner <your-org/user> --repo snpcert --tag development-host
+```
