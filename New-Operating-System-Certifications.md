@@ -35,6 +35,7 @@ cargo build --release
 
 If you would like to use the images available in AMD's snpcert repository & post the results in an issue there:
 ```
+gh auth login
 ./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host
 ```
 You can optionally add a filter at the end if you do not want to run tests for every image availble:
@@ -47,7 +48,7 @@ You can also fork the `AMDEPYC/snpcert` repository to build alternate images and
 You should see the following screen:  
 <img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/e3de00a0-b04d-4bea-9800-1238fb39c703" />
 
-While this screen is up, the images specified are available for testing. Pressing q will kill the dispatch process.
+While this screen is up, the images specified are available for testing. Each image has an icon status to the left of its name. See [Workflow-Stats](https://github.com/AMDEPYC/dispatch?tab=readme-ov-file#workflow-states) for a table of the icon meanings. Pressing q will kill the dispatch process.
 
 ## Test Server Setup
 ### 1. Ensure SEV features are enabled on your hardware & firmware
