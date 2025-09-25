@@ -81,7 +81,7 @@ Manually:
 In either case, after this is complete you should see releases `development-host` and `development-guest`.
 
 ### 3. Enable Issues
-If they are not already enabled, check the box to enable issues, so that `dispatch` can send certification results in the form of a new issue.
+If they are not already enabled, check the box to enable issues, so that `dispatch` can send certification results in the form of a new issue.  
 <img width="803" height="400" alt="image" src="https://github.com/user-attachments/assets/70597867-5261-453a-bfa9-0043ade6247d" />
 
 ### 4. Run dispatch
