@@ -58,11 +58,21 @@ You should see the following screen:
 While this screen is up, the images specified are available for testing. Each image has an icon status to the left of its name. See [Workflow-Stats](https://github.com/AMDEPYC/dispatch?tab=readme-ov-file#workflow-states) for a table of the icon meanings. Pressing q will kill the dispatch process.
 
 ## Test Server Setup
+
+### Reference Manuals
+- [Using SEV with AMD EPYC processors](https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/tuning-guides/58207-using-sev-with-amd-epyc-processors.pdf)
+- [HPE Gen11 Reference](https://support.hpe.com/hpesc/public/docDisplay?docId=sd00003788en_us&page=GUID-0F514002-9AE6-41F1-9005-1B910268FFD0.html)
+- [Dell EMC PowerEdge Reference](https://www.dell.com/support/manuals/en-ai/poweredge-r7525/r7525_bios_ism_pub/processor-settings?guid=guid-ec36d324-4f45-4bc1-bb51-de2db7cc5cd9)
+
+Some servers manually may not yet be listed.
+
 ### 1. Ensure SEV features are enabled on your hardware & firmware
-Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI.
+Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI. See the Reference Manuals section above,
+
+Running a certification test on a Test Server that is not property configured for SEV will result in an early failure on the `snphost ok` check. You can check the Github issue output for details on the specific SEV feature missing.
 
 ### 2. Enable HTTP boot
-Set the HTTP boot path using the URL & port of your dispatch server. By default `dispatch` will expose port 8080 on your server, so the URL will look like:
+Set the HTTP boot path using the URL & port of your dispatch server. See the Reference Manuals section above for instructions. By default `dispatch` will expose port 8080 on your server, so the URL will look like:
 ```
 http://<server.ip.address>:8080/dispatch
 ```
@@ -73,7 +83,7 @@ http://<server.ip.address>:8080/dispatch
 > ```
 > In the future dispatch will support adding the extension.
 
-Update the boot order so that HTTP boot is first.
+Update the boot order so that HTTP boot is first. 
 
 ### 3. Boot the machine using HTTP boot
 If configured correctly, in the Test Server's console you'll see it downloading the host image. You can switch back to your dispatch server and watch for the status of the test via the icons to the left of the images. See [Workflow-Stats](https://github.com/AMDEPYC/dispatch?tab=readme-ov-file#workflow-states) for a table of the icon meanings. When it reaches 🏁 , you should see a new Github Issue in the repository that you specified when invoking `dispatch`.
