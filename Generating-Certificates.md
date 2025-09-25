@@ -64,7 +64,7 @@ While this screen is up, the images specified are queued for testing. Each image
 - [HPE Gen11 Reference](https://support.hpe.com/hpesc/public/docDisplay?docId=sd00003788en_us&page=GUID-0F514002-9AE6-41F1-9005-1B910268FFD0.html)
 - [Dell EMC PowerEdge Reference](https://www.dell.com/support/manuals/en-ai/poweredge-r7525/r7525_bios_ism_pub/processor-settings?guid=guid-ec36d324-4f45-4bc1-bb51-de2db7cc5cd9)
 
-Some servers manually may not yet be listed.
+Some server manuals may not yet be listed.
 
 ### 1. Ensure SEV features are enabled on your hardware & firmware
 Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI. See the Reference Manuals section above,
