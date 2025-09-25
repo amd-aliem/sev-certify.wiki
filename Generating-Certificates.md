@@ -13,7 +13,7 @@ On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/d
 ### 1. Install dependencies  
 Install any missing dependencies from this list:
 - Rust https://www.rust-lang.org/tools/install
-- avahi-daemon https://snapcraft.io/install/avahi/ubuntu
+- avahi-daemon https://avahi.org/
 - gh https://github.com/cli/cli?tab=readme-ov-file#installation
 
 Ubuntu Example:
@@ -21,11 +21,9 @@ Ubuntu Example:
 # Install Rust
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 
-# Install Avahi Daemon
-sudo snap install avahi
-
-# Install Github CLI
+# Install GH and Avahi
 sudo apt update
+sudo apt install avahi-daemon
 sudo apt install gh
 ```
 
@@ -40,7 +38,7 @@ cargo build --release
 
 Log into github:
 ```
-git auth login
+gh auth login
 ```
 
 If you would like to use the images available in AMD's snpcert repository & post the results in an issue there:
