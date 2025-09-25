@@ -11,9 +11,10 @@ The snpcert repository contains self-service tools to generate AMD SEV certifica
 On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. See its README for detailed information about how it works.
 
 ### 1. Install dependencies  
-If not previously installed, install rust and avahi-daemon:
+Install any missing dependencies from this list:
 - Rust https://www.rust-lang.org/tools/install
 - avahi-daemon https://snapcraft.io/install/avahi/ubuntu
+- gh https://github.com/cli/cli?tab=readme-ov-file#installation
 
 Example for Ubuntu
 ```
@@ -22,6 +23,10 @@ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 
 # Install Avahi Daemon
 sudo snap install avahi
+
+# Install GH
+sudo apt update
+sudo apt install gh
 ```
 
 ### 2. Clone and Build `AMDEPYC/dispatch`
