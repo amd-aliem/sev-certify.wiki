@@ -33,9 +33,13 @@ cargo build --release
 
 ### 3. Run dispatch to start serving images
 
+Log into github:
+```
+git auth login
+```
+
 If you would like to use the images available in AMD's snpcert repository & post the results in an issue there:
 ```
-gh auth login
 ./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host
 ```
 You can optionally add a filter at the end if you do not want to run tests for every image availble:
