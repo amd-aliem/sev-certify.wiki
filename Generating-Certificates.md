@@ -24,7 +24,7 @@ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 # Install Avahi Daemon
 sudo snap install avahi
 
-# Install GH
+# Install Github CLI
 sudo apt update
 sudo apt install gh
 ```
