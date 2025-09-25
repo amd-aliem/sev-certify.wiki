@@ -50,7 +50,8 @@ You should see the following screen:
 While this screen is up, the images specified are available for testing. Pressing q will kill the dispatch process.
 
 ## Test Server Setup
-### 1. Ensure SEV features are enabled on your hardware & firmware. Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI.
+### 1. Ensure SEV features are enabled on your hardware & firmware
+Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI.
 
 ### 2. Enable HTTP boot using the URL & port of your dispatch server. By default `dispatch` will expose port 8080 on your server, so the URL will look like:
 ```
