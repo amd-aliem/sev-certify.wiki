@@ -101,7 +101,7 @@ Trigger the github actions (either manually or through pushing a commit) to crea
 Manually:  
 <img width="1122" height="516" alt="image" src="https://github.com/user-attachments/assets/4acbd45a-1a0e-4b85-960d-e33b9e567737" />
 
-In either case, after this is complete you should see releases `development-host` and `development-guest`.
+In either case, after this is complete you should see releases with tags `development-host` and `development-guest` in your fork.
 
 ### 3. Enable Issues
 If they are not already enabled, check the box to enable issues, so that `dispatch` can send certification results in the form of a new issue.  
