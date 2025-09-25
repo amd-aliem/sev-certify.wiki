@@ -1,7 +1,7 @@
 The snpcert repository contains self-service tools to generate certifications for operating systems. The following instructions will utilize the user's AMD EPYC server to run a series of SEV acceptance tests on the operating system and create a Github Issue containing the test results and certificate.
 
 ## Requirements
-- **[Test Server]** An AMD EPYC server enabled for SEV 3.0
+- **[Test Server]** An AMD EPYC server enabled with SEV 3.0
 - **[Dispatch Host]** A separate computing instance with an IP reachable from the AMD EPYC server for HTTP boot and capability to install:
   - rust
   - avahi-daemon
