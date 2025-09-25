@@ -53,7 +53,8 @@ While this screen is up, the images specified are available for testing. Pressin
 ### 1. Ensure SEV features are enabled on your hardware & firmware
 Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI.
 
-### 2. Enable HTTP boot using the URL & port of your dispatch server. By default `dispatch` will expose port 8080 on your server, so the URL will look like:
+### 2. Enable HTTP boot
+Set the HTTP boot path using the URL & port of your dispatch server. By default `dispatch` will expose port 8080 on your server, so the URL will look like:
 ```
 http://<server.ip.address>:8080/dispatch
 ```
