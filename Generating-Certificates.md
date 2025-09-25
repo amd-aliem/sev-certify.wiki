@@ -38,12 +38,7 @@ gh release download -R github.com/AMDEPYC/dispatch --pattern 'dispatch-*'
 chmod a+x dispatch*
 ```
 
-Alternatively you could build from source if desired:
-```
-git clone https://github.com/AMDEPYC/dispatch.git
-cd dispatch
-cargo build --release
-```
+Alternatively you could build from source if desired.
 
 ### 3. Run dispatch to start serving images
 
