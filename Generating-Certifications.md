@@ -48,6 +48,10 @@ You can optionally add a filter at the end if you do not want to run tests for e
 ```
 
 You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certifications#forking-amdepycsnpcert-for-certification-testing) for more information.
+```
+./target/release/dispatch --owner <your org/username> --repo snpcert --tag development-host ubuntu
+```
+
 
 You should see the following screen:  
 <img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/e3de00a0-b04d-4bea-9800-1238fb39c703" />
