@@ -2,9 +2,12 @@ The snpcert repository contains self-service tools to generate AMD SEV certifica
 
 ## Requirements
 - **[Test Server]** An AMD EPYC server enabled with SEV 3.0
-- **[Dispatch Host]** A separate computing instance with an IP reachable from the AMD EPYC server for HTTP boot and capability to install:
-  - rust
-  - avahi-daemon
+- **[Dispatch Host]** A separate computing instance with the following restrictions:
+  - Must have an IP reachable from the AMD EPYC server for HTTP boot
+  - Must have support for:
+    - gh
+    - rust
+    - avahi-daemon (currently not supported on Windows)
 
 ## Dispatch Host Setup
 
