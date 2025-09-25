@@ -11,7 +11,7 @@ The snpcert repository contains self-service tools to generate AMD SEV certifica
 
 ## Dispatch Host Setup
 
-On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. See its README for detailed information about how it works.
+On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. This tool serves images from the `snpcert` repo. These images are configured to boot on the Test Server bare-metal and automatically run a series of tests before transmitting results back to the Dispatch server. Then `dispatch` opens a GH issue in the specified repo with the certificate results. See its README for detailed information about how it works.
 
 ### 1. Install dependencies  
 Install any missing dependencies from this list:
