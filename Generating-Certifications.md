@@ -2,13 +2,13 @@ The snpcert repository contains self-service tools to generate certifications fo
 
 ## Requirements
 - **[Test Server]** An AMD EPYC server enabled for SEV 3.0
-- **[Dispatch Server]** A separate computing instance with an IP reachable from the AMD EPYC server for HTTP boot and capability to install:
+- **[Dispatch Host]** A separate computing instance with an IP reachable from the AMD EPYC server for HTTP boot and capability to install:
   - rust
   - avahi-daemon
 
-## Dispatch Server Setup
+## Dispatch Host Setup
 
-On your Dispatch Server, build and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. See its README for detailed information about how it works.
+On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. See its README for detailed information about how it works.
 
 ### 1. Install dependencies  
 If not previously installed, install rust and avahi-daemon:
@@ -51,7 +51,6 @@ You can also fork the `AMDEPYC/snpcert` repository to build alternate images and
 ```
 ./target/release/dispatch --owner <your org/username> --repo snpcert --tag development-host ubuntu
 ```
-
 
 You should see the following screen:  
 <img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/e3de00a0-b04d-4bea-9800-1238fb39c703" />
