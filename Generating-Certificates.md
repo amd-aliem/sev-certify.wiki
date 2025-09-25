@@ -37,8 +37,7 @@ Download the [latest dispatch binaries](https://github.com/AMDEPYC/dispatch/rele
 gh release download -R github.com/AMDEPYC/dispatch --pattern 'dispatch-*'
 chmod a+x dispatch*
 ```
-
-Alternatively you could build from source if desired.
+Or clone the repository and build it from source.
 
 ### 3. Run dispatch to start serving images
 
