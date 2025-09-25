@@ -47,7 +47,7 @@ You can optionally add a filter at the end if you do not want to run tests for e
 ./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host ubuntu
 ```
 
-You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Link] for more information.
+You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certifications#forking-amdepycsnpcert-for-certification-testing) for more information.
 
 You should see the following screen:  
 <img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/e3de00a0-b04d-4bea-9800-1238fb39c703" />
@@ -76,6 +76,8 @@ If configured correctly, in the Test Server's console you'll see it downloading 
 If you wish to build alternate images and/or send test results to an alternate repository, fork `AMDEPYC/snpcert` into your organization or personal account.
 
 ### 1. Fork the repository
+Fork this repository into your account or organization: [AMDEPYC/snpcert](https://github.com/AMDEPYC/snpcert)
+See [Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository)
 
 ### 2. Build Images
 Trigger the github actions (either manually or through pushing a commit) to create a release with images.
