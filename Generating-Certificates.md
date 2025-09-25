@@ -53,7 +53,7 @@ You can optionally add a filter at the end if you do not want to run tests for e
 ./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host ubuntu
 ```
 
-You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certifications#forking-amdepycsnpcert-for-certification-testing) for more information.
+You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certificates#forking-amdepycsnpcert-for-certification-testing) for more information.
 ```
 ./target/release/dispatch --owner <your org/username> --repo snpcert --tag development-host ubuntu
 ```
