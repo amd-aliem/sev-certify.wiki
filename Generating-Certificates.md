@@ -16,7 +16,7 @@ Install any missing dependencies from this list:
 - avahi-daemon https://snapcraft.io/install/avahi/ubuntu
 - gh https://github.com/cli/cli?tab=readme-ov-file#installation
 
-Example for Ubuntu
+Ubuntu Example:
 ```
 # Install Rust
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
