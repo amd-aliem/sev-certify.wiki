@@ -32,7 +32,7 @@ Log into github:
 gh auth login
 ```
 
-Download the [latest dispatch binaries](https://github.com/AMDEPYC/dispatch/releases):
+Download the [latest dispatch binaries](https://github.com/AMDEPYC/dispatch/releases) through the web or through `gh`:
 ```
 gh release download -R github.com/AMDEPYC/dispatch --pattern 'dispatch-*'
 chmod a+x dispatch*
