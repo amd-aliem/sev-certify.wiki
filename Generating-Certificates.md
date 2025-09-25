@@ -5,8 +5,7 @@ The snpcert repository contains self-service tools to generate AMD SEV certifica
 - **[Dispatch Host]** A separate computing instance with the following restrictions:
   - Must have an IP reachable from the AMD EPYC server for HTTP boot
   - Must have support for:
-    - gh
-    - rust
+    - gh (GitHub CLI)
     - avahi-daemon (currently not supported on Windows)
 
 ## Dispatch Host Setup
@@ -15,47 +14,44 @@ On your Dispatch Host, build and run the [dispatch](https://github.com/AMDEPYC/d
 
 ### 1. Install dependencies  
 Install any missing dependencies from this list:
-- Rust https://www.rust-lang.org/tools/install
 - avahi-daemon https://avahi.org/
 - gh https://github.com/cli/cli?tab=readme-ov-file#installation
 
 Ubuntu Example:
 ```
-# Install Rust
-curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
-
 # Install GH and Avahi
 sudo apt update
 sudo apt install avahi-daemon
 sudo apt install gh
 ```
 
-### 2. Clone and Build `AMDEPYC/dispatch`
-```
-git clone https://github.com/AMDEPYC/dispatch.git
-cd dispatch
-cargo build --release
-```
-
-### 3. Run dispatch to start serving images
+### 2. Download `AMDEPYC/dispatch`
 
 Log into github:
 ```
 gh auth login
 ```
 
+Download the latest dispatch binaries:
+```
+gh release download -R github.com/AMDEPYC/dispatch --pattern 'dispatch-*'
+chmod a+x dispatch*
+```
+
+### 3. Run dispatch to start serving images
+
 If you would like to use the images available in AMD's snpcert repository & post the results in an issue there:
 ```
-./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host
+./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host
 ```
 You can optionally add a filter at the end if you do not want to run tests for every image availble:
 ```
-./target/release/dispatch --owner AMDEPYC --repo snpcert --tag development-host ubuntu
+./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host ubuntu
 ```
 
 You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in the issues there - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certificates#forking-amdepycsnpcert-for-certification-testing) for more information.
 ```
-./target/release/dispatch --owner <your org/username> --repo snpcert --tag development-host ubuntu
+./dispatch-linux-x86_64 --owner <your org/username> --repo snpcert --tag development-host ubuntu
 ```
 
 You should see the following screen:  
@@ -116,5 +112,5 @@ If they are not already enabled, check the box to enable issues, so that `dispat
 ### 4. Run dispatch
 You can now run dispatch while specifying the new repository:
 ```
-./target/release/dispatch --owner <your-org/user> --repo snpcert --tag development-host
+./dispatch-linux-x86_64 --owner <your-org/user> --repo snpcert --tag development-host
 ```
