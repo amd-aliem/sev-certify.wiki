@@ -32,10 +32,17 @@ Log into github:
 gh auth login
 ```
 
-Download the latest dispatch binaries:
+Download the [latest dispatch binaries](https://github.com/AMDEPYC/dispatch/releases):
 ```
 gh release download -R github.com/AMDEPYC/dispatch --pattern 'dispatch-*'
 chmod a+x dispatch*
+```
+
+Alternatively you could build from source if desired:
+```
+git clone https://github.com/AMDEPYC/dispatch.git
+cd dispatch
+cargo build --release
 ```
 
 ### 3. Run dispatch to start serving images
