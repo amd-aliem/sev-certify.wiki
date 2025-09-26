@@ -70,7 +70,7 @@ While this screen is up, the images specified are queued for testing. Each image
 Some server manuals may not yet be listed.
 
 ### 1. Ensure SEV features are enabled on your hardware & firmware
-Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI. See the Reference Manuals section above,
+Instructions may differ based on the server offering. This may involve updating your firmware and enabling AMD SEV features in the BIOS/UEFI. See the Reference Manuals section above.
 
 Running a certification test on a Test Server that is not property configured for SEV will result in an early failure on the `snphost ok` check. You can check the Github issue output for details on the specific SEV feature missing.
 
