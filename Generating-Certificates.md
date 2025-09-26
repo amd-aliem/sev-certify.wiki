@@ -45,7 +45,7 @@ If you would like to use the images available in AMD's snpcert repository & post
 ```
 ./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host
 ```
-You can optionally add a filter at the end if you do not want to run tests for every image availble:
+You can optionally add a filter at the end if you want to run on a subset of images:
 ```
 ./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host ubuntu
 ```
