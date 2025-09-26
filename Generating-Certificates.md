@@ -45,17 +45,18 @@ If you would like to use the images available in AMD's snpcert repository & post
 ```
 ./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag devel
 ```
+
 You can optionally add a filter at the end if you want to run on a subset of images:
 ```
-./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag devel
+./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag devel ubuntu
 ```
 
 You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in that repository's issues - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certificates#forking-amdepycsnpcert-for-certification-testing) for more information.
 ```
-./dispatch-linux-x86_64 --owner <your org/username> --repo snpcert --tag devel ubuntu
+./dispatch-linux-x86_64 --owner <your org/username> --repo snpcert --tag devel
 ```
 
-You should see the following screen:  
+If you run the first command with no filter specified, you should see the following screen:  
 <img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/e3de00a0-b04d-4bea-9800-1238fb39c703" />
 
 While this screen is up, the images specified are queued for testing. Each image has an status icon to the left of its name. See [Workflow-Stats](https://github.com/AMDEPYC/dispatch?tab=readme-ov-file#workflow-states) for a table of the icon meanings. Pressing q will kill the dispatch process.
