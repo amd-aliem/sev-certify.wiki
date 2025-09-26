@@ -43,11 +43,11 @@ Or clone the repository and build it from source.
 
 If you would like to use the images available in AMD's snpcert repository & post the results in an issue there:
 ```
-./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host
+./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag devel
 ```
 You can optionally add a filter at the end if you want to run on a subset of images:
 ```
-./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag development-host ubuntu
+./dispatch-linux-x86_64 --owner AMDEPYC --repo snpcert --tag devel
 ```
 
 You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in that repository's issues - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certificates#forking-amdepycsnpcert-for-certification-testing) for more information.
