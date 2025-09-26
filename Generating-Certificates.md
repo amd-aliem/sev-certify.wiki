@@ -52,7 +52,7 @@ You can optionally add a filter at the end if you want to run on a subset of ima
 
 You can also fork the `AMDEPYC/snpcert` repository to build alternate images and have certification results posted in that repository's issues - see [Forking snpcert](https://github.com/amd-aliem/snpcert/wiki/Generating-Certificates#forking-amdepycsnpcert-for-certification-testing) for more information.
 ```
-./dispatch-linux-x86_64 --owner <your org/username> --repo snpcert --tag development-host ubuntu
+./dispatch-linux-x86_64 --owner <your org/username> --repo snpcert --tag devel ubuntu
 ```
 
 You should see the following screen:  
@@ -104,7 +104,7 @@ Trigger the github actions (either manually or through pushing a commit) to crea
 Manually:  
 <img width="1122" height="516" alt="image" src="https://github.com/user-attachments/assets/4acbd45a-1a0e-4b85-960d-e33b9e567737" />
 
-In either case, after this is complete you should see releases with tags `development-host` and `development-guest` in your fork.
+In either case, after this is complete you should see releases with tags `devel` in your fork.
 
 ### 3. Enable Issues
 If they are not already enabled, check the box to enable issues, so that `dispatch` can send certification results in the form of a new issue.  
@@ -113,5 +113,5 @@ If they are not already enabled, check the box to enable issues, so that `dispat
 ### 4. Run dispatch
 You can now run dispatch while specifying the new repository:
 ```
-./dispatch-linux-x86_64 --owner <your-org or username> --repo snpcert --tag development-host
+./dispatch-linux-x86_64 --owner <your-org or username> --repo snpcert --tag devel
 ```
