@@ -113,5 +113,5 @@ If they are not already enabled, check the box to enable issues, so that `dispat
 ### 4. Run dispatch
 You can now run dispatch while specifying the new repository:
 ```
-./dispatch-linux-x86_64 --owner <your-org/user> --repo snpcert --tag development-host
+./dispatch-linux-x86_64 --owner <your-org or username> --repo snpcert --tag development-host
 ```
