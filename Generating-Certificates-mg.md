@@ -98,7 +98,7 @@ http://<server.ip.address>:8080/dispatch
 >
 > Currently http, not https, must be used.
 >
-> The URL should be specifiable as part of a Network/HTTP setting and being able to specify should not require disabling DHCP.
+> Hint: In the BIOS/UEFI settings, the URL should be specifiable as part of a Network/HTTP setting and being able to specify should not require disabling DHCP.
 
 
 Update the boot order so that HTTP boot is first. Alternatively, there may be a One-Time Boot or similar setting where HTTP boot can be specified.
