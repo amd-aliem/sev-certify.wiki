@@ -3,14 +3,14 @@ The snpcert repository contains self-service tools to generate AMD SEV certifica
 ## Requirements
 - **[Test Server]** An AMD EPYC server enabled with SEV 3.0
 - **[Dispatch Host]** A separate computing instance with the following restrictions:
-  - Must have an IP reachable from the AMD EPYC server for HTTP boot
+  - Must have an IP reachable from the AMD EPYC server (the Test Server) for HTTP boot
   - Must have support for:
     - gh (GitHub CLI)
     - avahi-daemon (currently not supported on Windows)
 
 ## Dispatch Host Setup
 
-On your Dispatch Host, download and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. This tool serves images from the `snpcert` repo. These images are configured to boot on the Test Server bare-metal and automatically run a series of tests before transmitting results back to the Dispatch server. Then `dispatch` opens a GH issue in the specified repo with the certificate results. See the [dispatch](https://github.com/AMDEPYC/dispatch) README for detailed information about how it works.
+On your Dispatch Host, download and run the [dispatch](https://github.com/AMDEPYC/dispatch) tool. This tool serves images from the `snpcert` repo. These images are configured to boot on the Test Server bare-metal and automatically run a series of tests before transmitting results back to the Dispatch server. Then `dispatch` opens a GH issue in the specified repo with the certification results. See the [dispatch](https://github.com/AMDEPYC/dispatch) README for detailed information about how it works.
 
 ### 1. Install dependencies  
 Install any missing dependencies from this list:
